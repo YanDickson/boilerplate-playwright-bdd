@@ -8,6 +8,7 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+.features-gen/
 
 # Env files
 /src/helper/env/
