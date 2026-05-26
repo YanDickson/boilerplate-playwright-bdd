@@ -4,6 +4,7 @@ Feature: Automation Labs Form
 
 	Scenario: Fill out form and submit form
 		Given I open the path "/form.php"
+		And I wait for navigation to the path "/form.php"
 		When I fill "Judy" to the inputfield "firstNameInput" on page "FormPage"
 		And I expect that input field "firstNameInput" on page "FormPage" to contain value "Judy"
 		And I fill "Lyndsey" to the inputfield "middleNameInput" on page "FormPage"
