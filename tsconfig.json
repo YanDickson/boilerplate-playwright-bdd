@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "lib": ["ES2021", "DOM"],
+
+    "typeRoots": ["./node_modules/@types", "./src/types"],
+    "resolveJsonModule": true,
+    "strict": true,
+    "rootDir": "src",
+    "module": "NodeNext",
+    "target": "ESNext",
+    "moduleResolution": "NodeNext",
+    "allowJs": true,
+    "esModuleInterop": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}

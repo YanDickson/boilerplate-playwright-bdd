@@ -1,0 +1,18 @@
+
+package-lock.json
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Env files
+/src/helper/env/
+
+# Test Results and Reports
+
+# Test users
+src/helper/data/users.json

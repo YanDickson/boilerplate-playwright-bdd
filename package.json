@@ -1,0 +1,31 @@
+{
+  "name": "playwright-bdd-boilerplate",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test-uat": "npx bddgen && cross-env ENV=uat && npx playwright test",
+    "test-uat-ui": "npx bddgen && cross-env ENV=uat && npx playwright test --ui",
+    "test-uat-head": "npx bddgen && cross-env ENV=uat && npx playwright test --headed",
+    "prettier:fix": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "prettier:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md}\""
+  },
+  "keywords": [],
+  "author": "Yanique Dickson",
+  "license": "ISC",
+  "description": "This project is to automate the test scenarios for the CSDM project. It will be used to test the functionality of the product and to ensure that it is working as expected.",
+  "devDependencies": {
+    "@playwright/test": "1.59.1",
+    "@types/node": "25.6.2",
+    "cross-env": "^10.1.0",
+    "dotenv": "17.4.2",
+    "playwright-bdd": "8.5.0",
+    "prettier": "3.8.3",
+    "prettier-plugin-gherkin": "4.0.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.22.3"
+  },
+  "dependencies": {
+    "playwright": "1.59.1"
+  }
+}
