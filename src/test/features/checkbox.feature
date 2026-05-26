@@ -4,6 +4,7 @@ Feature: Automation Labs Checkbox
 
 	Scenario: Check and uncheck checkboxes
 		Given I open the path "/checkbox.php"
+    And I reload the page
     When I check element "enabledCheckDemo1" on page "CheckboxPage"
     And I check element "enabledCheckDemo2" on page "CheckboxPage"
     And I uncheck element "enabledCheckDemo2" on page "CheckboxPage"
